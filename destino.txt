@@ -1,0 +1,52 @@
+Universidad de Programacion y Sistemas
+
+Proyecto: Transferencia de Archivos en Red LAN
+
+Este documento fue creado como parte de una practica de programacion en Java utilizando sockets TCP y arquitectura cliente/servidor.
+
+El sistema esta compuesto por tres computadoras conectadas dentro de una misma red local:
+
+PC A:
+Contiene el archivo origen.txt y actua como servidor de archivos.
+
+PC B:
+Funciona como intermediaria del proceso. Su trabajo consiste en conectarse a la PC A, leer el contenido del archivo y reenviar la informacion a la PC C.
+
+PC C:
+Recibe los datos enviados y crea automaticamente el archivo destino.txt.
+
+El objetivo principal del proyecto es demostrar la comunicacion entre procesos distribuidos mediante conexiones de red utilizando Java.
+
+El programa realiza automaticamente las siguientes tareas:
+
+- Esperar conexiones entrantes
+- Leer archivos de texto
+- Enviar informacion por sockets
+- Recibir datos desde la red
+- Crear nuevos archivos
+- Guardar informacion recibida
+
+Tecnologias utilizadas:
+- Java
+- Maven
+- TCP/IP
+- Programacion orientada a objetos
+
+Conceptos aplicados:
+- Cliente y servidor
+- Transferencia de datos
+- Manejo de archivos
+- Comunicacion LAN
+- Streams de entrada y salida
+
+La informacion transferida viaja desde la PC A hasta la PC C pasando primero por la PC B.
+
+Este tipo de arquitectura es utilizada en muchos sistemas reales donde existe un servidor principal, un intermediario y un servidor destino.
+
+El proyecto fue ejecutado correctamente y el archivo destino.txt fue creado exitosamente en la computadora receptora.
+
+Autor:
+Emanuel Orozco
+
+Fin del documento.
+

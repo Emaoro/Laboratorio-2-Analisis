@@ -1,0 +1,46 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+
+         xsi:schemaLocation="
+         http://maven.apache.org/POM/4.0.0
+         http://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+    <!-- Version de Maven -->
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- Nombre del paquete -->
+    <groupId>com.cog</groupId>
+
+    <!-- Nombre del proyecto -->
+    <artifactId>ProyectoRedLAN</artifactId>
+
+    <!-- Version -->
+    <version>1.0</version>
+
+    <!-- Plugin para ejecutar clases Java -->
+    <build>
+
+        <plugins>
+
+            <plugin>
+
+                <groupId>org.codehaus.mojo</groupId>
+
+                <artifactId>exec-maven-plugin</artifactId>
+
+                <version>3.1.0</version>
+
+                <configuration>
+
+                    <!-- Clase principal -->
+                    <mainClass>com.cog.Main</mainClass>
+
+                </configuration>
+
+            </plugin>
+
+        </plugins>
+
+    </build>
+
+</project>
